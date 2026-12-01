@@ -1,5 +1,19 @@
 # Changelog
 
+## [2026.12.0](https://github.com/inclusive-design/responsible-ai/compare/v2026.9.0...v2026.12.0) (2026-12-01)
+
+
+### Bug Fixes
+
+* switch auth base_url ([3c17950](https://github.com/inclusive-design/responsible-ai/commit/3c17950faa3ac5bf5707d3abd729af0054cc1f42))
+
+
+### Miscellaneous Chores
+
+* **release:** bump version ([8e8aa00](https://github.com/inclusive-design/responsible-ai/commit/8e8aa00d32d60fb73846a382d2742f3b073742f5))
+* **release:** bump version ([12caacf](https://github.com/inclusive-design/responsible-ai/commit/12caacfd08827a15f6ff26e09c502032927886c6))
+* **release:** bump version ([224a892](https://github.com/inclusive-design/responsible-ai/commit/224a89285d47c3149e4b589e6d3512448ebbf3a7))
+
 ## [2026.9.0](https://github.com/inclusive-design/responsible-ai/compare/v2026.8.0...v2026.9.0) (2026-09-25)
 
 
